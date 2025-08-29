@@ -1,0 +1,522 @@
+* {
+    box-sizing: border-box;
+    margin: 0px;
+    padding: 0px;
+    font-style:normal;
+}
+
+body {
+    background-color: rgb(84, 82, 104);
+    
+
+}
+
+/* HOME PAGE */
+
+ #Box1 {
+    height: 70px;
+    display: flex ;
+ }
+
+ #homes {
+  height: 900px;
+ }
+
+
+.navbar {
+    background-color: rgb(143, 146, 180);
+    border-radius: 5px;
+    height: 60px;
+    width: 100%;
+    position: fixed;
+}
+
+.navbar ul {
+    overflow: auto;
+}
+
+.navbar li {
+    float: left;
+    list-style: none;
+    margin: 13px 20px;
+    color: rgb(17, 78, 127);
+}
+
+.navbar li a:hover {
+    color: aliceblue;
+    font-size: large;
+}
+
+.navbar li a {
+    border-right: 1px solid rgb(5, 32, 55);
+    padding: 2px;
+    text-decoration: none;
+}
+
+#box {
+    float: right;
+    border-radius: 50;
+    color: rgb(17, 78, 127);
+    font-weight: bolder;
+    font-size: large;
+    background-color: rgb(178, 182, 213);
+}
+
+#box:hover {
+    color: aliceblue;
+    font-size: larger;
+}
+
+.toggle {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+    font-size: 1.2rem;
+    flex-flow: row wrap;
+}
+
+.switch {
+    width: 40px;
+    height: 20px;
+    background: #8496a3;
+    border-radius: 10px;
+    position: relative;
+}
+
+.switch::before {
+    content: "";
+    position: absolute;
+    top: 2px;
+    left: 20px;
+    width: 16px;
+    height: 16px;
+    background: white;
+    border-radius: 50%;
+}
+
+
+
+
+
+
+
+
+#Heading1 {
+    display: flex;
+    justify-content: center;
+    align-items: end;
+    height: 250px;
+    width: 400px;
+    color: rgb(240, 240, 240);
+}
+
+#Heading2 {
+    display: flex;
+    justify-content: center;
+    width: 400px;
+    color: rgb(224, 224, 224);
+}
+
+.para {
+    margin-left: 120px;
+    color: white;
+}
+
+.social-icons {
+    display: flex;
+    padding: 20px;
+    height:200px;
+    margin-top: 20px;
+    margin-left: 50px;
+    position: static;
+}
+
+.icon {
+    display: flex;
+    margin-left: 50px;
+    border-radius: 20%;
+    height: 50px;
+    width: 50px;
+    background-color:white
+}
+
+.photo:hover {
+    background-color: rgb(230, 204, 221);
+    
+
+}
+
+.Profile{
+    display: flex;
+    justify-content: center;
+    margin-left: 550px;
+    margin-right: 400px;
+    bottom: 400px;
+    position: relative;
+    width: fit-content;
+    height: 700px;
+   
+}
+
+.Profile-Image{
+    height: 500px;
+    width: 350px;
+    margin-top: 150px ;
+    margin-right: 500px;
+    border-radius: 50px;
+
+
+}
+.Profile-Image:hover {
+    width: 400px;
+    height: 600px;
+    transition : all 2s ease-in-out 0s;
+    
+}
+
+.btn{
+    color: rgb(24, 37, 77);
+    height: 20px;
+    width: 150px;
+    position: relative;
+    right: 200px;
+    margin-top: 90px;
+    border-radius: 10%;
+    background-color: rgb(211, 226, 229);
+}
+
+
+
+
+
+
+
+
+
+/*ABOUT ME */
+
+#About {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 200px;
+    height: 850px;
+    margin-top: 80px;
+}
+
+#Myphoto {
+    height: 700px;
+    width: 400px;
+    margin-left: 170px;
+    border-radius: 70px;
+    margin-top: 80px;
+}
+
+.About {
+    color: white;
+    line-height: 25px;
+    margin-top: 50px;
+}
+
+.read-more-content {
+    max-height: 0;
+    overflow: hidden;
+    transition: all 0.5s ease;
+    
+  }
+
+  input[type="checkbox"] {
+    display: none;
+    
+  }
+
+  .read-more-toggle:checked ~.read-more-content {
+    max-height: 200px; 
+  }
+
+  .read-more-label {
+    display: inline-block;
+    margin-top: 10px;
+    color: #110f8c;
+    cursor: pointer;
+    margin-left: 20px;
+    background-color: aliceblue;
+  }
+
+#Myphoto:hover {
+    width: 420px;
+    height: 720px;
+    transition : all 0.5s linear 0s;
+}
+
+.read-more-label:hover {
+    background-color: #eed3e9;
+}
+
+
+
+
+
+
+/* MY SKIILS */
+
+#Skills {
+    height: 800px;
+    text-align: center;
+    color: white;
+    font-weight: bolder;
+    margin-top: 150px;
+    column-gap: 30px;
+    
+}
+
+#web{
+    display: flex;
+}
+
+
+.skills {
+  max-width: 600px;
+  margin-left: 100px ;
+  margin-top: 150px;
+  
+}
+
+.scale{
+    width: 600px;   
+}
+
+.progress {
+    background: #ddd;
+    border-radius: 50px;
+    overflow: hidden;
+    margin: 10px 0;
+  }
+  .progress div {
+    height: 20px;
+    background: #d4a9cc;
+  }
+
+.Image{
+    margin-top: 120px;
+    margin-left: 200px;
+   
+    
+}
+
+#image {
+    height: 400px;
+    width: 500px;
+    border-radius: 10%;
+  }
+
+#Image:hover {
+    transform: rotate3d();
+}
+
+
+
+
+
+
+
+/* MY CERTIFICATES */
+
+#Certificates {
+    height: 750px;
+    margin-top: 200px;
+}
+
+h1 {
+    text-align: center;
+    color: white;
+}
+
+#cards {
+    height: 900px;
+    width: 1200px;
+    border: 2px solid whitesmoke;
+    margin-left: 300px;
+    margin-top: 30px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-evenly;
+    align-items: center;
+}
+
+.card {
+    height: 330px;
+    width: 310px;
+    border: 2px solid whitesmoke;
+    box-shadow: 0 0 20px rgb(188, 130, 217);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    margin: 30px;
+    color: white;    
+}
+
+.card:hover {
+    background-color: rgb(98, 82, 127);
+    transition: all 0.2s linear 0s;
+    width: 315px;
+    height: 335px;
+}
+
+.heading {
+    color: white;
+    text-align: center;
+    margin-top: 30px;
+}
+
+p {
+    color: white;
+    margin: 20px;
+}
+
+.Btn {
+    color: rgb(24, 37, 77);
+    height: 25px;
+    width: 120px;
+    border: 2px solid black;
+    background-color: rgb(211, 226, 229);
+    text-align: center;
+    margin-top: 20px;
+    }
+
+.Btn:hover {
+    background-color: #e5d9e2;
+    box-shadow: 0 0 30px rgb(154, 135, 213);
+}
+
+
+
+/* MY PROJECTS */
+
+#Projects {
+    margin-top: 500px;
+}
+
+
+
+#Proj {
+    display: flex;
+    justify-content: space-evenly;
+    flex-wrap: wrap;
+    width: 1200px;
+    height: 800px;
+    margin-left: 230px;
+    margin-top: 30px;
+}
+
+.img {
+    height: 182px;
+    width: 290px;
+}
+
+
+.img:hover {
+    transition: all 0.2s linear 0s;
+    height: 192px;
+    width: 300px;
+}
+
+
+
+/* CONTACT */
+
+#Contact {
+    margin-top: 200px;
+    height: 500px;
+}
+
+#hd2{
+    text-align: center;
+    color: white;
+    margin: 50px;
+    
+}
+
+form {
+    max-width: 500px;
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+  }
+  input, textarea {
+    padding: 10px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+  }
+  
+
+
+
+
+  /* FOOTER */
+  footer {
+    background: #333545;
+    color: white;
+    text-align: center;
+    padding: 30px 20px;
+  }
+  .footer-buttons .Btn {
+    margin: 5px;
+  }
+  
+
+
+
+  /* Responsive */
+
+/* Tablets */
+@media (min-width: 600px) and (max-width: 1024px) {
+  .navbar ul {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  #Myphoto {
+    width: 300px;
+    height: 400px;
+    margin-top: 200px;
+  }
+
+  .Profile-Image{
+    width: 300px;
+    height: 400px;
+    margin-left: 1500px;
+    margin-bottom: 500px;
+  }
+
+
+  #About {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .social-icons {
+    justify-content: center;
+    flex-wrap: wrap;
+    margin-left: 0;
+  }
+
+  #cards, #Proj {
+    width: 90%;
+    margin: auto;
+    flex-wrap: wrap;
+  }
+
+  .card {
+    margin: 10px;
+  }
+
+  .Image img {
+    width: 100%;
+    height: auto;
+  }
+}
+
+  
